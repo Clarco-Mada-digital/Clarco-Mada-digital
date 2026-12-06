@@ -1,13 +1,13 @@
 <div align="center">
 
-# Salut, moi c'est Clarco 👋
+# Salut, moi c'est Clarco RAHERINANDRASANA 👋
 
 ### Développeur Full-Stack & Mobile · Architecte SaaS & ERP · IA locale & Open Source
 
 📍 Antsiranana, Madagascar · 🌍 Disponible en remote · ✅ Ouvert aux CDI, missions freelance et collaborations
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-clarco--mada--digital.github.io-7a5cff?style=for-the-badge&logo=astro&logoColor=white)](https://clarco-mada-digital.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-clark--brayan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/clark-brayan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-clarco--raherinandrasana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/clarco-raherinandrasana)
 
 </div>
 
@@ -58,6 +58,6 @@
 
 <div align="center">
 
-💬 Un projet, une mission ou juste envie d'échanger ? Contactez-moi via [LinkedIn](https://www.linkedin.com/in/clark-brayan) ou mon [portfolio](https://clarco-mada-digital.github.io).
+💬 Un projet, une mission ou juste envie d'échanger ? Contactez-moi via [LinkedIn](https://www.linkedin.com/in/clarco-raherinandrasana) ou mon [portfolio](https://clarco-mada-digital.github.io).
 
 </div>
